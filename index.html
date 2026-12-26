@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="hi">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>One Minute Concept </title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- Animated Anatomy Background -->
+    <div class="anatomy-bg" aria-hidden="true">
+        <!-- Heart -->
+        <svg class="organ organ-heart" viewBox="0 0 100 100">
+            <path d="M50 86 C20 65 8 45 16 27 C22 14 38 14 50 28 C62 14 78 14 84 27 C92 45 80 65 50 86 Z" />
+        </svg>
+
+        <!-- Bone -->
+        <svg class="organ organ-bone" viewBox="0 0 140 60">
+            <path
+                d="M24 22 C12 10 4 22 14 30 C4 38 12 50 24 38 L116 38 C128 50 136 38 126 30 C136 22 128 10 116 22 Z" />
+        </svg>
+
+        <!-- Stomach -->
+        <svg class="organ organ-stomach" viewBox="0 0 120 100">
+            <path d="M42 14 C56 18 60 32 76 34 C96 36 104 56 90 74 C76 90 48 86 36 72 C24 58 28 38 30 22 Z" />
+        </svg>
+
+        <!-- Brain -->
+        <svg class="organ organ-brain" viewBox="0 0 120 90">
+            <path
+                d="M60 16 C44 12 24 20 22 36 C12 42 14 62 26 68 C32 78 48 80 60 72 C72 80 88 78 94 68 C106 62 108 42 98 36 C96 20 76 12 60 16 Z" />
+        </svg>
+
+        <!-- Lungs -->
+        <svg class="organ organ-lungs" viewBox="0 0 140 100">
+            <path
+                d="M66 12 L74 12 L74 44 L66 44 Z M56 26 C32 28 20 52 22 82 C36 86 52 78 58 60 Z M84 26 C108 28 120 52 118 82 C104 86 88 78 82 60 Z" />
+        </svg>
+    </div>
+
+    <!-- Main Content -->
+    <header class="topbar">
+        <div class="brand">
+            <div class="logo-badge" aria-hidden="true">
+                <svg viewBox="0 0 64 64">
+                    <circle cx="32" cy="32" r="28" />
+                    <path d="M32 49 C20 40 15 31 20 23 C24 18 30 20 32 25 C34 20 40 18 44 23 C49 31 44 40 32 49 Z" />
+                </svg>
+            </div>
+            <div>
+                <span class="brand-title">One Minute Concept</span>
+                <span class="brand-sub">Anatomy • Physiology • Nursing PYQ</span>
+            </div>
+        </div>
+        <nav class="nav-pills">
+            <a href="#concepts">Concepts</a>
+            <a href="#systems">Systems</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero glass">
+            <p class="tag">60-SECOND VISUAL REVISION</p>
+            <h1>HUMEN ANTOMY & NURSING CONCEPTS — Fast, Colorful, and Easy to Remember tricks</h1>
+            <p class="lead">
+                हड्डियों, हार्ट, स्टमक, ब्रेन और लंग्स के ज़रूरी पॉइंट्स एक मिनट में रिवाइज करें।
+            </p>
+            <div class="cta-row">
+                <a class="btn primary" href="#concepts">आज के कॉन्सेप्ट्स देखें</a>
+                <span class="pill-note">NORCET • State Nursing • Rapid Recap</span>
+            </div>
+        </section>
+
+        <section id="concepts" class="grid">
+            <article class="card glass">
+                <span class="badge">Cardio</span>
+                <h2>Cardiac Cycle & Valves</h2>
+                <p>Tricuspid, Bicuspid (Mitral), Pulmonary और Aortic valves की लोकेशन व S1/S2 साउंड्स का शॉर्ट ब्रेक।
+                </p>
+            </article>
+            <article class="card glass">
+                <span class="badge">GI System</span>
+                <h2>Stomach & Acid-Base</h2>
+                <p>Parietal cells (HCl & Intrinsic Factor), Chief cells (Pepsinogen) और gastric motility के हाई-यील्ड
+                    पॉइंट्स।</p>
+            </article>
+            <article class="card glass">
+                <span class="badge">Musculoskeletal</span>
+                <h2>Axial vs Appendicular</h2>
+                <p>206 bones का क्विक मैप, joints के प्रकार और fracture healing की स्टेजेस।</p>
+            </article>
+        </section>
+
+        <section id="systems" class="systems-strip glass">
+            <span>🦴 Skeletal</span>
+            <span>❤️ Cardiovascular</span>
+            <span>🫃 Gastrointestinal</span>
+            <span>🧠 Nervous</span>
+            <span>🫁 Respiratory</span>
+            <span>🩸 Hematology</span>
+            <span>🫀 Endocrine</span>
+            <span>🩺 Pathology</span>
+
+        </section>
+        <style>
+            .yt-grid {
+                display: flex;
+                flex-direction: column;
+                gap: 24px;
+                width: 100%;
+                padding: 16px;
+                box-sizing: border-box;
+            }
+
+            .yt-box {
+                width: 100%;
+                max-width: 100%;
+                background: #0f172a;
+                border-radius: 12px;
+                overflow: hidden;
+                box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+            }
+
+            .yt-frame {
+                width: 100%;
+                height: auto;
+                aspect-ratio: 16 / 9;
+                min-height: 450px;
+                border: none;
+                display: block;
+            }
+
+            /* मोबाइल स्क्रीन के लिए */
+            @media (max-width: 768px) {
+                .yt-grid {
+                    padding: 8px;
+                    gap: 16px;
+                }
+
+                .yt-frame {
+                    min-height: 220px;
+                }
+            }
+        </style>
+
+        <section class="yt-grid glass">
+
+            <!-- LINK 1 (यहाँ अपना पहला YouTube Embed लिंक डालें) -->
+            <div class="yt-box" data-label="LINK 1">
+                <iframe class="yt-frame" src="https://www.youtube.com/embed/8iNz-LN9eaU" title="YouTube video 1"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                </iframe>
+            </div>
+
+            <!-- LINK 2 (यहाँ अपना दूसरा YouTube Embed लिंक डालें) -->
+            <div class="yt-box" data-label="LINK 2">
+                <iframe class="yt-frame" src="https://www.youtube.com/embed/H-yVHg2AJwA?si=UNO41Kr_EyjhHoAw"
+                    title="YouTube video 2"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                </iframe>
+            </div>
+
+            <!-- LINK 3 (LINK_3 की जगह अपना Embed लिंक डालें) -->
+            <div class="yt-box" data-label="LINK 3">
+                <iframe class="yt-frame" src="https://www.youtube.com/embed/49CqkayA8Vw?si=L8OBlkHk6waZjI6I"
+                    title="YouTube video 3"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                </iframe>
+            </div>
+
+            <!-- LINK 4 (LINK_4 की जगह अपना Embed लिंक डालें) -->
+            <div class="yt-box" data-label="LINK 4">
+                <iframe class="yt-frame" src="https://www.youtube.com/embed/JmorOZpCi_0?si=Z2_tNPI0-3VYJALp"
+                    title="YouTube video 4"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                </iframe>
+            </div>
+
+            <!-- LINK 5 (LINK_5 की जगह अपना Embed लिंक डालें) -->
+            <div class="yt-box" data-label="LINK 5">
+                <iframe class="yt-frame" src="https://www.youtube.com/embed/yiE1lO0GgJE?si=pcmU80BXTRmJE2jK"
+                    title="YouTube video 5"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                </iframe>
+            </div>
+
+        </section>
+
+
+
+    </main>
+    <style>
+        .omc-footer {
+            background: linear-gradient(135deg, #c98a1c 0%, #9b6a15 50%, #5c4319 100%);
+            color: #fff8e7;
+            padding: 24px 20px 18px;
+            border-radius: 16px 16px 0 0;
+            margin-top: 28px;
+            border-top: 2px solid #f6c445;
+            box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.25);
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            box-sizing: border-box;
+            width: 100%;
+        }
+
+        .omc-footer-inner {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .omc-footer-brand {
+            flex: 1 1 280px;
+        }
+
+        .omc-footer-brand h3 {
+            margin: 0 0 6px;
+            font-size: 1.2rem;
+            color: #ffd966;
+            letter-spacing: 0.3px;
+        }
+
+        .omc-footer-brand p {
+            margin: 0;
+            font-size: 0.9rem;
+            line-height: 1.5;
+            color: #fef3d6;
+        }
+
+        .omc-footer-contact,
+        .omc-footer-social {
+            flex: 1 1 220px;
+        }
+
+        .omc-footer h4 {
+            margin: 0 0 8px;
+            font-size: 0.95rem;
+            color: #ffd966;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+        }
+
+        .omc-footer-contact p {
+            margin: 4px 0;
+            font-size: 0.9rem;
+            color: #fff8e7;
+        }
+
+        .omc-footer-contact a {
+            color: #ffe28a;
+            text-decoration: none;
+        }
+
+        .omc-footer-contact a:hover {
+            text-decoration: underline;
+        }
+
+        .omc-social-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .omc-social-links a {
+            display: inline-block;
+            padding: 6px 12px;
+            background: rgba(34, 24, 10, 0.45);
+            border: 1px solid rgba(255, 217, 102, 0.45);
+            border-radius: 999px;
+            color: #fff8e7;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+
+        .omc-social-links a:hover {
+            background: #f6c445;
+            color: #1f1606;
+            border-color: #f6c445;
+        }
+
+        .omc-footer-bottom {
+            max-width: 1100px;
+            margin: 18px auto 0;
+            padding-top: 12px;
+            border-top: 1px solid rgba(255, 217, 102, 0.28);
+            text-align: center;
+            font-size: 0.82rem;
+            color: #f3dfb0;
+        }
+
+        @media (max-width: 640px) {
+            .omc-footer {
+                padding: 20px 16px 14px;
+            }
+
+            .omc-footer-inner {
+                flex-direction: column;
+                gap: 16px;
+            }
+        }
+    </style>
+
+    <footer class="omc-footer">
+        <div class="omc-footer-inner">
+
+            <!-- About / Website Details -->
+            <div class="omc-footer-brand">
+                <h3>One Minute Concept</h3>
+                <p>
+                    60-Second Visual Revision for Human Anatomy, Physiology &amp; Nursing PYQs.
+                    NORCET, State Nursing Officer &amp; CHO exams ke liye tez, aasan aur high-yield concepts.
+                </p>
+            </div>
+
+            <!-- Personal Details & Email -->
+            <div class="omc-footer-contact">
+                <h4>Creator &amp; Contact</h4>
+                <p><strong>Name:</strong> Rahul Jaltaniya</p>
+                <p><strong>Gmail:</strong> <a href="mailto:YOUR_EMAIL@gmail.com">rahuljalyhaniya2000@gmail.com</a></p>
+            </div>
+
+            <!-- Social Media IDs -->
+            <div class="omc-footer-social">
+                <h4>Follow &amp; Connect</h4>
+                <div class="omc-social-links">
+                    <a href="https://www.instagram.com/one_minute_concept?jplx=MWRqNTFsY29jYzNicg==" target="_blank" rel="noopener">Istastagram</a>
+                    <a href="https://youtube.com/@rahuljalthaniya?si=CNQrquica0QZ6dKL" target="_blank" rel="noopener">YouTube</a>
+                    <a href="https://t.me/YOUR_TELEGRAM_ID" target="_blank" rel="noopener">Telegram</a>
+                    <a href="https://threads.net/@YOUR_THREADS_ID" target="_blank" rel="noopener">Threads</a>
+                    <a href="https://whatsapp.com/channel/0029Vb9j7QqFnSz45BLltU1M" target="_blank"
+                        rel="noopener">WhatsApp channel
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="omc-footer-bottom">
+            &copy; 2026 One Minute Concept &bull; Created by Rahul Jaltaniya. All Rights Reserved.
+        </div>
+    </footer>
+
+
+</body>
+
+</html>
